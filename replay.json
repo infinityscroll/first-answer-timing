@@ -1,0 +1,26 @@
+{
+  "math": {
+    "scored": 1656,
+    "incomplete_scored_first": 1251,
+    "incomplete_first_correct": 249,
+    "immediate_win_outside_last_revealed_bin": 219,
+    "excluded": 146,
+    "out_of_range_prefix": 1,
+    "strict_same": 290,
+    "strict_later": 143,
+    "strict_earlier": 5,
+    "identical_prior_text_same": 6,
+    "identical_prior_text_later": 2
+  },
+  "actions": {
+    "scored": 993,
+    "incomplete_scored_first": 970,
+    "incomplete_first_correct": 12,
+    "immediate_win_outside_last_revealed_bin": 6,
+    "excluded": 64,
+    "strict_later": 116,
+    "strict_same": 245,
+    "identical_prior_text_same": 167,
+    "identical_prior_text_later": 44
+  }
+}

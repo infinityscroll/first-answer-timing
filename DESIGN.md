@@ -1,0 +1,10 @@
+# Timing and stopping in an independently released multi-turn corpus
+
+Fixed before aggregate outcome tabulation. The question and synthetic concern were published by infinityscroll in microsoft/lost_in_conversation #9. Test that concern on Pavan Kumar Dubasi's independently generated workshop corpus. It predates the GitHub question. This is a local reuse of his data and Microsoft's protocol, without any implication of agreement or collaboration. This does not determine how the original authors computed their tables.
+
+Primary corpus is every scored sharded math run with at least one evaluated answer. Math is the one task here that overlaps the original timing analysis. Treat actions as a separate exploratory binary-outcome control and omit the continuous data-to-text task. Retain every model. Describe exclusions. F is the one-based assistant turn of the first answer attempt, L is the final assistant turn, S is the number of shards in the task definition, K is the number of distinct shards revealed by F. The log of the classifier and evaluation must agree about F. Endpoints use exact rational arithmetic.
+
+1. On K < S and separately on F < S, test whether F = L recovers first-attempt success. Report how many decisions this concerns, including successes. Never equate first-attempt success with final success after retries.
+2. Compare scored final success across five equal bins of F/L versus K/S and min(1, F/S). Primary bins are (0, .2], (.2, .4], ..., (.8, 1]. Repeat with left-closed bins (last includes 1). Report model-specific and pooled figures, without interpreting differences as causal.
+3. In groups with identical model, problem, F and K, compare every final-success/final-failure pair. Tabulate which outcome has the higher F/L and how often the displayed five-bin category moves. Test additional exact matching on the ordered prefix of revealed shards. These are dependent pairs. Report paired counts and no significance tests.
+4. A replay check should independently reconstruct all timing fields from public sharded logs. Provide a minimal pure-Python drop-in extractor for future logs.

@@ -1,0 +1,3661 @@
+{
+  "math": {
+    "unscored": 146,
+    "pooled": {
+      "all": {
+        "n": 1656,
+        "unknown_first": 0,
+        "first_correct": 558,
+        "first_is_last": 654,
+        "mismatch": 96,
+        "final_correct": 1057
+      },
+      "incomplete": {
+        "n": 1251,
+        "unknown_first": 0,
+        "first_correct": 249,
+        "first_is_last": 249,
+        "mismatch": 0,
+        "final_correct": 748
+      },
+      "first_before_plan": {
+        "n": 1219,
+        "unknown_first": 0,
+        "first_correct": 245,
+        "first_is_last": 245,
+        "mismatch": 0,
+        "final_correct": 741
+      },
+      "right": {
+        "observed": {
+          "n": [
+            27,
+            165,
+            309,
+            391,
+            764
+          ],
+          "wins": [
+            8,
+            59,
+            168,
+            227,
+            595
+          ],
+          "rates": [
+            0.2963,
+            0.35758,
+            0.54369,
+            0.58056,
+            0.7788
+          ]
+        },
+        "revealed": {
+          "n": [
+            28,
+            211,
+            368,
+            520,
+            529
+          ],
+          "wins": [
+            13,
+            114,
+            228,
+            346,
+            356
+          ],
+          "rates": [
+            0.46429,
+            0.54028,
+            0.61957,
+            0.66538,
+            0.67297
+          ]
+        },
+        "planned": {
+          "n": [
+            28,
+            197,
+            352,
+            495,
+            584
+          ],
+          "wins": [
+            13,
+            109,
+            222,
+            340,
+            373
+          ],
+          "rates": [
+            0.46429,
+            0.5533,
+            0.63068,
+            0.68687,
+            0.6387
+          ]
+        }
+      },
+      "left": {
+        "observed": {
+          "n": [
+            12,
+            146,
+            257,
+            368,
+            873
+          ],
+          "wins": [
+            1,
+            40,
+            129,
+            223,
+            664
+          ],
+          "rates": [
+            0.08333,
+            0.27397,
+            0.50195,
+            0.60598,
+            0.7606
+          ]
+        },
+        "revealed": {
+          "n": [
+            17,
+            193,
+            279,
+            498,
+            669
+          ],
+          "wins": [
+            7,
+            97,
+            152,
+            338,
+            463
+          ],
+          "rates": [
+            0.41176,
+            0.50259,
+            0.5448,
+            0.67871,
+            0.69208
+          ]
+        },
+        "planned": {
+          "n": [
+            17,
+            179,
+            269,
+            465,
+            726
+          ],
+          "wins": [
+            7,
+            92,
+            149,
+            328,
+            481
+          ],
+          "rates": [
+            0.41176,
+            0.51397,
+            0.5539,
+            0.70538,
+            0.66253
+          ]
+        }
+      },
+      "matched": {
+        "groups": 137,
+        "rows": 577,
+        "pairs": 555,
+        "raw_winner_later": 177,
+        "right_winner_later": 133,
+        "left_winner_later": 83,
+        "immediate_win": 251,
+        "immediate_win_incomplete": 91,
+        "raw_same": 364,
+        "right_same": 414,
+        "left_same": 463,
+        "raw_winner_earlier": 14,
+        "right_winner_earlier": 8,
+        "left_winner_earlier": 9
+      },
+      "strict": {
+        "groups": 115,
+        "rows": 469,
+        "pairs": 438,
+        "raw_same": 290,
+        "right_same": 327,
+        "left_same": 379,
+        "immediate_win": 199,
+        "raw_winner_later": 143,
+        "raw_winner_earlier": 5,
+        "right_winner_later": 109,
+        "left_winner_later": 57,
+        "immediate_win_incomplete": 76,
+        "right_winner_earlier": 2,
+        "left_winner_earlier": 2
+      }
+    },
+    "models": {
+      "claude-sonnet4.5": {
+        "all": {
+          "n": 165,
+          "unknown_first": 0,
+          "first_correct": 64,
+          "first_is_last": 73,
+          "mismatch": 9,
+          "final_correct": 120
+        },
+        "incomplete": {
+          "n": 127,
+          "unknown_first": 0,
+          "first_correct": 35,
+          "first_is_last": 35,
+          "mismatch": 0,
+          "final_correct": 91
+        },
+        "first_before_plan": {
+          "n": 120,
+          "unknown_first": 0,
+          "first_correct": 34,
+          "first_is_last": 34,
+          "mismatch": 0,
+          "final_correct": 90
+        },
+        "right": {
+          "observed": {
+            "n": [
+              1,
+              7,
+              43,
+              34,
+              80
+            ],
+            "wins": [
+              0,
+              5,
+              29,
+              20,
+              66
+            ],
+            "rates": [
+              0.0,
+              0.71429,
+              0.67442,
+              0.58824,
+              0.825
+            ]
+          },
+          "revealed": {
+            "n": [
+              0,
+              11,
+              46,
+              59,
+              49
+            ],
+            "wins": [
+              0,
+              9,
+              32,
+              45,
+              34
+            ],
+            "rates": [
+              null,
+              0.81818,
+              0.69565,
+              0.76271,
+              0.69388
+            ]
+          },
+          "planned": {
+            "n": [
+              0,
+              10,
+              41,
+              59,
+              55
+            ],
+            "wins": [
+              0,
+              8,
+              31,
+              44,
+              37
+            ],
+            "rates": [
+              null,
+              0.8,
+              0.7561,
+              0.74576,
+              0.67273
+            ]
+          }
+        },
+        "left": {
+          "observed": {
+            "n": [
+              1,
+              6,
+              30,
+              41,
+              87
+            ],
+            "wins": [
+              0,
+              4,
+              19,
+              25,
+              72
+            ],
+            "rates": [
+              0.0,
+              0.66667,
+              0.63333,
+              0.60976,
+              0.82759
+            ]
+          },
+          "revealed": {
+            "n": [
+              0,
+              11,
+              32,
+              58,
+              64
+            ],
+            "wins": [
+              0,
+              9,
+              21,
+              41,
+              49
+            ],
+            "rates": [
+              null,
+              0.81818,
+              0.65625,
+              0.7069,
+              0.76562
+            ]
+          },
+          "planned": {
+            "n": [
+              0,
+              10,
+              28,
+              57,
+              70
+            ],
+            "wins": [
+              0,
+              8,
+              21,
+              39,
+              52
+            ],
+            "rates": [
+              null,
+              0.8,
+              0.75,
+              0.68421,
+              0.74286
+            ]
+          }
+        },
+        "matched": {
+          "groups": 8,
+          "rows": 30,
+          "pairs": 26,
+          "raw_winner_later": 5,
+          "right_winner_later": 3,
+          "left_winner_later": 4,
+          "immediate_win": 6,
+          "immediate_win_incomplete": 1,
+          "raw_same": 21,
+          "right_same": 23,
+          "left_same": 22
+        },
+        "strict": {
+          "groups": 5,
+          "rows": 20,
+          "pairs": 19,
+          "raw_same": 18,
+          "right_same": 19,
+          "left_same": 19,
+          "immediate_win": 5,
+          "raw_winner_later": 1
+        }
+      },
+      "deepseek-r1": {
+        "all": {
+          "n": 323,
+          "unknown_first": 0,
+          "first_correct": 111,
+          "first_is_last": 124,
+          "mismatch": 13,
+          "final_correct": 231
+        },
+        "incomplete": {
+          "n": 247,
+          "unknown_first": 0,
+          "first_correct": 48,
+          "first_is_last": 48,
+          "mismatch": 0,
+          "final_correct": 168
+        },
+        "first_before_plan": {
+          "n": 242,
+          "unknown_first": 0,
+          "first_correct": 46,
+          "first_is_last": 46,
+          "mismatch": 0,
+          "final_correct": 164
+        },
+        "right": {
+          "observed": {
+            "n": [
+              1,
+              31,
+              58,
+              84,
+              149
+            ],
+            "wins": [
+              1,
+              10,
+              39,
+              58,
+              123
+            ],
+            "rates": [
+              1.0,
+              0.32258,
+              0.67241,
+              0.69048,
+              0.8255
+            ]
+          },
+          "revealed": {
+            "n": [
+              2,
+              40,
+              66,
+              109,
+              106
+            ],
+            "wins": [
+              2,
+              21,
+              46,
+              84,
+              78
+            ],
+            "rates": [
+              1.0,
+              0.525,
+              0.69697,
+              0.77064,
+              0.73585
+            ]
+          },
+          "planned": {
+            "n": [
+              2,
+              38,
+              62,
+              108,
+              113
+            ],
+            "wins": [
+              2,
+              21,
+              42,
+              86,
+              80
+            ],
+            "rates": [
+              1.0,
+              0.55263,
+              0.67742,
+              0.7963,
+              0.70796
+            ]
+          }
+        },
+        "left": {
+          "observed": {
+            "n": [
+              0,
+              26,
+              45,
+              77,
+              175
+            ],
+            "wins": [
+              0,
+              5,
+              28,
+              54,
+              144
+            ],
+            "rates": [
+              null,
+              0.19231,
+              0.62222,
+              0.7013,
+              0.82286
+            ]
+          },
+          "revealed": {
+            "n": [
+              1,
+              38,
+              49,
+              96,
+              139
+            ],
+            "wins": [
+              1,
+              19,
+              32,
+              73,
+              106
+            ],
+            "rates": [
+              1.0,
+              0.5,
+              0.65306,
+              0.76042,
+              0.76259
+            ]
+          },
+          "planned": {
+            "n": [
+              1,
+              36,
+              47,
+              91,
+              148
+            ],
+            "wins": [
+              1,
+              19,
+              29,
+              73,
+              109
+            ],
+            "rates": [
+              1.0,
+              0.52778,
+              0.61702,
+              0.8022,
+              0.73649
+            ]
+          }
+        },
+        "matched": {
+          "groups": 23,
+          "rows": 122,
+          "pairs": 145,
+          "raw_same": 68,
+          "right_same": 85,
+          "left_same": 113,
+          "immediate_win": 75,
+          "raw_winner_earlier": 10,
+          "right_winner_earlier": 8,
+          "left_winner_earlier": 8,
+          "raw_winner_later": 67,
+          "right_winner_later": 52,
+          "left_winner_later": 24,
+          "immediate_win_incomplete": 40
+        },
+        "strict": {
+          "groups": 20,
+          "rows": 103,
+          "pairs": 127,
+          "raw_same": 59,
+          "right_same": 74,
+          "left_same": 102,
+          "raw_winner_earlier": 3,
+          "raw_winner_later": 65,
+          "right_winner_later": 51,
+          "left_winner_later": 23,
+          "immediate_win": 71,
+          "immediate_win_incomplete": 40,
+          "right_winner_earlier": 2,
+          "left_winner_earlier": 2
+        }
+      },
+      "llama3.3-70b": {
+        "all": {
+          "n": 94,
+          "unknown_first": 0,
+          "first_correct": 44,
+          "first_is_last": 54,
+          "mismatch": 10,
+          "final_correct": 60
+        },
+        "incomplete": {
+          "n": 58,
+          "unknown_first": 0,
+          "first_correct": 18,
+          "first_is_last": 18,
+          "mismatch": 0,
+          "final_correct": 34
+        },
+        "first_before_plan": {
+          "n": 55,
+          "unknown_first": 0,
+          "first_correct": 18,
+          "first_is_last": 18,
+          "mismatch": 0,
+          "final_correct": 34
+        },
+        "right": {
+          "observed": {
+            "n": [
+              0,
+              6,
+              8,
+              18,
+              62
+            ],
+            "wins": [
+              0,
+              2,
+              4,
+              9,
+              45
+            ],
+            "rates": [
+              null,
+              0.33333,
+              0.5,
+              0.5,
+              0.72581
+            ]
+          },
+          "revealed": {
+            "n": [
+              0,
+              6,
+              16,
+              29,
+              43
+            ],
+            "wins": [
+              0,
+              4,
+              10,
+              19,
+              27
+            ],
+            "rates": [
+              null,
+              0.66667,
+              0.625,
+              0.65517,
+              0.62791
+            ]
+          },
+          "planned": {
+            "n": [
+              0,
+              5,
+              17,
+              24,
+              48
+            ],
+            "wins": [
+              0,
+              3,
+              11,
+              18,
+              28
+            ],
+            "rates": [
+              null,
+              0.6,
+              0.64706,
+              0.75,
+              0.58333
+            ]
+          }
+        },
+        "left": {
+          "observed": {
+            "n": [
+              0,
+              5,
+              8,
+              15,
+              66
+            ],
+            "wins": [
+              0,
+              2,
+              3,
+              8,
+              47
+            ],
+            "rates": [
+              null,
+              0.4,
+              0.375,
+              0.53333,
+              0.71212
+            ]
+          },
+          "revealed": {
+            "n": [
+              0,
+              6,
+              11,
+              27,
+              50
+            ],
+            "wins": [
+              0,
+              4,
+              5,
+              19,
+              32
+            ],
+            "rates": [
+              null,
+              0.66667,
+              0.45455,
+              0.7037,
+              0.64
+            ]
+          },
+          "planned": {
+            "n": [
+              0,
+              5,
+              12,
+              23,
+              54
+            ],
+            "wins": [
+              0,
+              3,
+              6,
+              18,
+              33
+            ],
+            "rates": [
+              null,
+              0.6,
+              0.5,
+              0.78261,
+              0.61111
+            ]
+          }
+        },
+        "matched": {
+          "groups": 4,
+          "rows": 9,
+          "pairs": 5,
+          "raw_winner_later": 1,
+          "right_same": 5,
+          "left_same": 5,
+          "raw_same": 4
+        },
+        "strict": {
+          "groups": 4,
+          "rows": 9,
+          "pairs": 5,
+          "raw_winner_later": 1,
+          "right_same": 5,
+          "left_same": 5,
+          "raw_same": 4
+        }
+      },
+      "llama4-maverick": {
+        "all": {
+          "n": 320,
+          "unknown_first": 0,
+          "first_correct": 86,
+          "first_is_last": 104,
+          "mismatch": 18,
+          "final_correct": 188
+        },
+        "incomplete": {
+          "n": 250,
+          "unknown_first": 0,
+          "first_correct": 34,
+          "first_is_last": 34,
+          "mismatch": 0,
+          "final_correct": 136
+        },
+        "first_before_plan": {
+          "n": 247,
+          "unknown_first": 0,
+          "first_correct": 34,
+          "first_is_last": 34,
+          "mismatch": 0,
+          "final_correct": 136
+        },
+        "right": {
+          "observed": {
+            "n": [
+              16,
+              42,
+              64,
+              72,
+              126
+            ],
+            "wins": [
+              7,
+              22,
+              26,
+              40,
+              93
+            ],
+            "rates": [
+              0.4375,
+              0.52381,
+              0.40625,
+              0.55556,
+              0.7381
+            ]
+          },
+          "revealed": {
+            "n": [
+              18,
+              52,
+              80,
+              74,
+              96
+            ],
+            "wins": [
+              11,
+              31,
+              42,
+              41,
+              63
+            ],
+            "rates": [
+              0.61111,
+              0.59615,
+              0.525,
+              0.55405,
+              0.65625
+            ]
+          },
+          "planned": {
+            "n": [
+              18,
+              50,
+              79,
+              70,
+              103
+            ],
+            "wins": [
+              11,
+              30,
+              43,
+              40,
+              64
+            ],
+            "rates": [
+              0.61111,
+              0.6,
+              0.5443,
+              0.57143,
+              0.62136
+            ]
+          }
+        },
+        "left": {
+          "observed": {
+            "n": [
+              6,
+              36,
+              69,
+              64,
+              145
+            ],
+            "wins": [
+              1,
+              16,
+              31,
+              41,
+              99
+            ],
+            "rates": [
+              0.16667,
+              0.44444,
+              0.44928,
+              0.64062,
+              0.68276
+            ]
+          },
+          "revealed": {
+            "n": [
+              11,
+              46,
+              72,
+              75,
+              116
+            ],
+            "wins": [
+              6,
+              25,
+              33,
+              51,
+              73
+            ],
+            "rates": [
+              0.54545,
+              0.54348,
+              0.45833,
+              0.68,
+              0.62931
+            ]
+          },
+          "planned": {
+            "n": [
+              11,
+              44,
+              71,
+              71,
+              123
+            ],
+            "wins": [
+              6,
+              24,
+              34,
+              50,
+              74
+            ],
+            "rates": [
+              0.54545,
+              0.54545,
+              0.47887,
+              0.70423,
+              0.60163
+            ]
+          }
+        },
+        "matched": {
+          "groups": 26,
+          "rows": 113,
+          "pairs": 102,
+          "raw_winner_later": 25,
+          "right_winner_later": 18,
+          "left_winner_later": 16,
+          "immediate_win": 42,
+          "immediate_win_incomplete": 9,
+          "raw_same": 77,
+          "right_same": 84,
+          "left_same": 86
+        },
+        "strict": {
+          "groups": 27,
+          "rows": 100,
+          "pairs": 73,
+          "raw_winner_later": 17,
+          "right_winner_later": 14,
+          "left_winner_later": 10,
+          "raw_same": 56,
+          "right_same": 59,
+          "left_same": 63,
+          "immediate_win": 33,
+          "immediate_win_incomplete": 7
+        }
+      },
+      "llama4-scout": {
+        "all": {
+          "n": 99,
+          "unknown_first": 0,
+          "first_correct": 37,
+          "first_is_last": 42,
+          "mismatch": 5,
+          "final_correct": 64
+        },
+        "incomplete": {
+          "n": 74,
+          "unknown_first": 0,
+          "first_correct": 17,
+          "first_is_last": 17,
+          "mismatch": 0,
+          "final_correct": 44
+        },
+        "first_before_plan": {
+          "n": 73,
+          "unknown_first": 0,
+          "first_correct": 17,
+          "first_is_last": 17,
+          "mismatch": 0,
+          "final_correct": 44
+        },
+        "right": {
+          "observed": {
+            "n": [
+              0,
+              6,
+              13,
+              29,
+              51
+            ],
+            "wins": [
+              0,
+              2,
+              6,
+              16,
+              40
+            ],
+            "rates": [
+              null,
+              0.33333,
+              0.46154,
+              0.55172,
+              0.78431
+            ]
+          },
+          "revealed": {
+            "n": [
+              0,
+              10,
+              17,
+              39,
+              33
+            ],
+            "wins": [
+              0,
+              5,
+              12,
+              24,
+              23
+            ],
+            "rates": [
+              null,
+              0.5,
+              0.70588,
+              0.61538,
+              0.69697
+            ]
+          },
+          "planned": {
+            "n": [
+              0,
+              8,
+              18,
+              37,
+              36
+            ],
+            "wins": [
+              0,
+              4,
+              13,
+              23,
+              24
+            ],
+            "rates": [
+              null,
+              0.5,
+              0.72222,
+              0.62162,
+              0.66667
+            ]
+          }
+        },
+        "left": {
+          "observed": {
+            "n": [
+              0,
+              5,
+              10,
+              19,
+              65
+            ],
+            "wins": [
+              0,
+              1,
+              5,
+              9,
+              49
+            ],
+            "rates": [
+              null,
+              0.2,
+              0.5,
+              0.47368,
+              0.75385
+            ]
+          },
+          "revealed": {
+            "n": [
+              0,
+              10,
+              12,
+              27,
+              50
+            ],
+            "wins": [
+              0,
+              5,
+              9,
+              15,
+              35
+            ],
+            "rates": [
+              null,
+              0.5,
+              0.75,
+              0.55556,
+              0.7
+            ]
+          },
+          "planned": {
+            "n": [
+              0,
+              8,
+              13,
+              25,
+              53
+            ],
+            "wins": [
+              0,
+              4,
+              10,
+              14,
+              36
+            ],
+            "rates": [
+              null,
+              0.5,
+              0.76923,
+              0.56,
+              0.67925
+            ]
+          }
+        },
+        "matched": {
+          "groups": 10,
+          "rows": 30,
+          "pairs": 22,
+          "raw_winner_later": 10,
+          "right_winner_later": 10,
+          "left_same": 20,
+          "left_winner_later": 2,
+          "immediate_win": 10,
+          "immediate_win_incomplete": 8,
+          "raw_same": 12,
+          "right_same": 12
+        },
+        "strict": {
+          "groups": 8,
+          "rows": 24,
+          "pairs": 18,
+          "raw_winner_later": 9,
+          "right_winner_later": 9,
+          "left_same": 16,
+          "left_winner_later": 2,
+          "immediate_win": 8,
+          "immediate_win_incomplete": 7,
+          "raw_same": 9,
+          "right_same": 9
+        }
+      },
+      "mistral-pixtral-l": {
+        "all": {
+          "n": 74,
+          "unknown_first": 0,
+          "first_correct": 23,
+          "first_is_last": 33,
+          "mismatch": 10,
+          "final_correct": 37
+        },
+        "incomplete": {
+          "n": 52,
+          "unknown_first": 0,
+          "first_correct": 11,
+          "first_is_last": 11,
+          "mismatch": 0,
+          "final_correct": 25
+        },
+        "first_before_plan": {
+          "n": 50,
+          "unknown_first": 0,
+          "first_correct": 11,
+          "first_is_last": 11,
+          "mismatch": 0,
+          "final_correct": 25
+        },
+        "right": {
+          "observed": {
+            "n": [
+              7,
+              3,
+              4,
+              17,
+              43
+            ],
+            "wins": [
+              0,
+              1,
+              1,
+              6,
+              29
+            ],
+            "rates": [
+              0.0,
+              0.33333,
+              0.25,
+              0.35294,
+              0.67442
+            ]
+          },
+          "revealed": {
+            "n": [
+              7,
+              4,
+              6,
+              29,
+              28
+            ],
+            "wins": [
+              0,
+              2,
+              3,
+              17,
+              15
+            ],
+            "rates": [
+              0.0,
+              0.5,
+              0.5,
+              0.58621,
+              0.53571
+            ]
+          },
+          "planned": {
+            "n": [
+              7,
+              4,
+              6,
+              24,
+              33
+            ],
+            "wins": [
+              0,
+              2,
+              3,
+              14,
+              18
+            ],
+            "rates": [
+              0.0,
+              0.5,
+              0.5,
+              0.58333,
+              0.54545
+            ]
+          }
+        },
+        "left": {
+          "observed": {
+            "n": [
+              4,
+              4,
+              4,
+              16,
+              46
+            ],
+            "wins": [
+              0,
+              0,
+              1,
+              6,
+              30
+            ],
+            "rates": [
+              0.0,
+              0.0,
+              0.25,
+              0.375,
+              0.65217
+            ]
+          },
+          "revealed": {
+            "n": [
+              4,
+              5,
+              5,
+              30,
+              30
+            ],
+            "wins": [
+              0,
+              1,
+              2,
+              19,
+              15
+            ],
+            "rates": [
+              0.0,
+              0.2,
+              0.4,
+              0.63333,
+              0.5
+            ]
+          },
+          "planned": {
+            "n": [
+              4,
+              5,
+              5,
+              25,
+              35
+            ],
+            "wins": [
+              0,
+              1,
+              2,
+              16,
+              18
+            ],
+            "rates": [
+              0.0,
+              0.2,
+              0.4,
+              0.64,
+              0.51429
+            ]
+          }
+        },
+        "matched": {
+          "groups": 9,
+          "rows": 24,
+          "pairs": 16,
+          "raw_winner_later": 5,
+          "right_winner_later": 4,
+          "left_winner_later": 5,
+          "raw_same": 11,
+          "right_same": 12,
+          "left_same": 11,
+          "immediate_win": 11,
+          "immediate_win_incomplete": 3
+        },
+        "strict": {
+          "groups": 9,
+          "rows": 21,
+          "pairs": 12,
+          "raw_winner_later": 4,
+          "right_winner_later": 3,
+          "left_winner_later": 4,
+          "raw_same": 8,
+          "right_same": 9,
+          "left_same": 8,
+          "immediate_win": 7,
+          "immediate_win_incomplete": 2
+        }
+      },
+      "nova2-lite": {
+        "all": {
+          "n": 171,
+          "unknown_first": 0,
+          "first_correct": 55,
+          "first_is_last": 65,
+          "mismatch": 10,
+          "final_correct": 98
+        },
+        "incomplete": {
+          "n": 126,
+          "unknown_first": 0,
+          "first_correct": 20,
+          "first_is_last": 20,
+          "mismatch": 0,
+          "final_correct": 63
+        },
+        "first_before_plan": {
+          "n": 124,
+          "unknown_first": 0,
+          "first_correct": 20,
+          "first_is_last": 20,
+          "mismatch": 0,
+          "final_correct": 63
+        },
+        "right": {
+          "observed": {
+            "n": [
+              0,
+              22,
+              37,
+              34,
+              78
+            ],
+            "wins": [
+              0,
+              5,
+              16,
+              20,
+              57
+            ],
+            "rates": [
+              null,
+              0.22727,
+              0.43243,
+              0.58824,
+              0.73077
+            ]
+          },
+          "revealed": {
+            "n": [
+              0,
+              27,
+              38,
+              46,
+              60
+            ],
+            "wins": [
+              0,
+              12,
+              18,
+              29,
+              39
+            ],
+            "rates": [
+              null,
+              0.44444,
+              0.47368,
+              0.63043,
+              0.65
+            ]
+          },
+          "planned": {
+            "n": [
+              0,
+              24,
+              38,
+              42,
+              67
+            ],
+            "wins": [
+              0,
+              11,
+              18,
+              28,
+              41
+            ],
+            "rates": [
+              null,
+              0.45833,
+              0.47368,
+              0.66667,
+              0.61194
+            ]
+          }
+        },
+        "left": {
+          "observed": {
+            "n": [
+              0,
+              21,
+              25,
+              37,
+              88
+            ],
+            "wins": [
+              0,
+              4,
+              9,
+              22,
+              63
+            ],
+            "rates": [
+              null,
+              0.19048,
+              0.36,
+              0.59459,
+              0.71591
+            ]
+          },
+          "revealed": {
+            "n": [
+              0,
+              22,
+              27,
+              53,
+              69
+            ],
+            "wins": [
+              0,
+              10,
+              9,
+              34,
+              45
+            ],
+            "rates": [
+              null,
+              0.45455,
+              0.33333,
+              0.64151,
+              0.65217
+            ]
+          },
+          "planned": {
+            "n": [
+              0,
+              19,
+              27,
+              49,
+              76
+            ],
+            "wins": [
+              0,
+              9,
+              9,
+              33,
+              47
+            ],
+            "rates": [
+              null,
+              0.47368,
+              0.33333,
+              0.67347,
+              0.61842
+            ]
+          }
+        },
+        "matched": {
+          "groups": 18,
+          "rows": 60,
+          "pairs": 48,
+          "raw_winner_later": 15,
+          "right_winner_later": 9,
+          "left_winner_later": 6,
+          "raw_same": 31,
+          "right_same": 39,
+          "left_same": 42,
+          "immediate_win": 18,
+          "immediate_win_incomplete": 7,
+          "raw_winner_earlier": 2
+        },
+        "strict": {
+          "groups": 14,
+          "rows": 45,
+          "pairs": 37,
+          "raw_winner_later": 13,
+          "right_winner_later": 7,
+          "left_winner_later": 4,
+          "raw_same": 22,
+          "right_same": 30,
+          "left_same": 33,
+          "immediate_win": 11,
+          "immediate_win_incomplete": 5,
+          "raw_winner_earlier": 2
+        }
+      },
+      "palmyra-x5": {
+        "all": {
+          "n": 71,
+          "unknown_first": 0,
+          "first_correct": 30,
+          "first_is_last": 32,
+          "mismatch": 2,
+          "final_correct": 52
+        },
+        "incomplete": {
+          "n": 54,
+          "unknown_first": 0,
+          "first_correct": 15,
+          "first_is_last": 15,
+          "mismatch": 0,
+          "final_correct": 37
+        },
+        "first_before_plan": {
+          "n": 53,
+          "unknown_first": 0,
+          "first_correct": 15,
+          "first_is_last": 15,
+          "mismatch": 0,
+          "final_correct": 37
+        },
+        "right": {
+          "observed": {
+            "n": [
+              0,
+              8,
+              11,
+              18,
+              34
+            ],
+            "wins": [
+              0,
+              2,
+              9,
+              10,
+              31
+            ],
+            "rates": [
+              null,
+              0.25,
+              0.81818,
+              0.55556,
+              0.91176
+            ]
+          },
+          "revealed": {
+            "n": [
+              0,
+              10,
+              16,
+              27,
+              18
+            ],
+            "wins": [
+              0,
+              5,
+              13,
+              18,
+              16
+            ],
+            "rates": [
+              null,
+              0.5,
+              0.8125,
+              0.66667,
+              0.88889
+            ]
+          },
+          "planned": {
+            "n": [
+              0,
+              9,
+              15,
+              25,
+              22
+            ],
+            "wins": [
+              0,
+              5,
+              12,
+              18,
+              17
+            ],
+            "rates": [
+              null,
+              0.55556,
+              0.8,
+              0.72,
+              0.77273
+            ]
+          }
+        },
+        "left": {
+          "observed": {
+            "n": [
+              0,
+              6,
+              8,
+              21,
+              36
+            ],
+            "wins": [
+              0,
+              2,
+              4,
+              14,
+              32
+            ],
+            "rates": [
+              null,
+              0.33333,
+              0.5,
+              0.66667,
+              0.88889
+            ]
+          },
+          "revealed": {
+            "n": [
+              0,
+              10,
+              10,
+              28,
+              23
+            ],
+            "wins": [
+              0,
+              5,
+              8,
+              20,
+              19
+            ],
+            "rates": [
+              null,
+              0.5,
+              0.8,
+              0.71429,
+              0.82609
+            ]
+          },
+          "planned": {
+            "n": [
+              0,
+              9,
+              10,
+              25,
+              27
+            ],
+            "wins": [
+              0,
+              5,
+              7,
+              20,
+              20
+            ],
+            "rates": [
+              null,
+              0.55556,
+              0.7,
+              0.8,
+              0.74074
+            ]
+          }
+        },
+        "matched": {
+          "groups": 5,
+          "rows": 11,
+          "pairs": 6,
+          "raw_winner_later": 3,
+          "right_winner_later": 3,
+          "left_same": 5,
+          "immediate_win": 2,
+          "immediate_win_incomplete": 2,
+          "raw_same": 3,
+          "right_same": 3,
+          "left_winner_later": 1
+        },
+        "strict": {
+          "groups": 5,
+          "rows": 11,
+          "pairs": 6,
+          "raw_winner_later": 3,
+          "right_winner_later": 3,
+          "left_same": 5,
+          "immediate_win": 2,
+          "immediate_win_incomplete": 2,
+          "raw_same": 3,
+          "right_same": 3,
+          "left_winner_later": 1
+        }
+      },
+      "qwen3-32b": {
+        "all": {
+          "n": 339,
+          "unknown_first": 0,
+          "first_correct": 108,
+          "first_is_last": 127,
+          "mismatch": 19,
+          "final_correct": 207
+        },
+        "incomplete": {
+          "n": 263,
+          "unknown_first": 0,
+          "first_correct": 51,
+          "first_is_last": 51,
+          "mismatch": 0,
+          "final_correct": 150
+        },
+        "first_before_plan": {
+          "n": 255,
+          "unknown_first": 0,
+          "first_correct": 50,
+          "first_is_last": 50,
+          "mismatch": 0,
+          "final_correct": 148
+        },
+        "right": {
+          "observed": {
+            "n": [
+              2,
+              40,
+              71,
+              85,
+              141
+            ],
+            "wins": [
+              0,
+              10,
+              38,
+              48,
+              111
+            ],
+            "rates": [
+              0.0,
+              0.25,
+              0.53521,
+              0.56471,
+              0.78723
+            ]
+          },
+          "revealed": {
+            "n": [
+              1,
+              51,
+              83,
+              108,
+              96
+            ],
+            "wins": [
+              0,
+              25,
+              52,
+              69,
+              61
+            ],
+            "rates": [
+              0.0,
+              0.4902,
+              0.62651,
+              0.63889,
+              0.63542
+            ]
+          },
+          "planned": {
+            "n": [
+              1,
+              49,
+              76,
+              106,
+              107
+            ],
+            "wins": [
+              0,
+              25,
+              49,
+              69,
+              64
+            ],
+            "rates": [
+              0.0,
+              0.5102,
+              0.64474,
+              0.65094,
+              0.59813
+            ]
+          }
+        },
+        "left": {
+          "observed": {
+            "n": [
+              1,
+              37,
+              58,
+              78,
+              165
+            ],
+            "wins": [
+              0,
+              6,
+              29,
+              44,
+              128
+            ],
+            "rates": [
+              0.0,
+              0.16216,
+              0.5,
+              0.5641,
+              0.77576
+            ]
+          },
+          "revealed": {
+            "n": [
+              1,
+              45,
+              61,
+              104,
+              128
+            ],
+            "wins": [
+              0,
+              19,
+              33,
+              66,
+              89
+            ],
+            "rates": [
+              0.0,
+              0.42222,
+              0.54098,
+              0.63462,
+              0.69531
+            ]
+          },
+          "planned": {
+            "n": [
+              1,
+              43,
+              56,
+              99,
+              140
+            ],
+            "wins": [
+              0,
+              19,
+              31,
+              65,
+              92
+            ],
+            "rates": [
+              0.0,
+              0.44186,
+              0.55357,
+              0.65657,
+              0.65714
+            ]
+          }
+        },
+        "matched": {
+          "groups": 34,
+          "rows": 178,
+          "pairs": 185,
+          "raw_same": 137,
+          "right_same": 151,
+          "left_same": 159,
+          "immediate_win": 87,
+          "raw_winner_later": 46,
+          "immediate_win_incomplete": 21,
+          "raw_winner_earlier": 2,
+          "right_winner_later": 34,
+          "left_winner_later": 25,
+          "left_winner_earlier": 1
+        },
+        "strict": {
+          "groups": 23,
+          "rows": 136,
+          "pairs": 141,
+          "raw_same": 111,
+          "right_same": 119,
+          "left_same": 128,
+          "immediate_win": 62,
+          "raw_winner_later": 30,
+          "right_winner_later": 22,
+          "immediate_win_incomplete": 13,
+          "left_winner_later": 13
+        }
+      }
+    }
+  },
+  "actions": {
+    "unscored": 64,
+    "pooled": {
+      "all": {
+        "n": 993,
+        "unknown_first": 20,
+        "first_correct": 15,
+        "first_is_last": 15,
+        "mismatch": 0,
+        "final_correct": 523
+      },
+      "incomplete": {
+        "n": 990,
+        "unknown_first": 20,
+        "first_correct": 12,
+        "first_is_last": 12,
+        "mismatch": 0,
+        "final_correct": 520
+      },
+      "first_before_plan": {
+        "n": 990,
+        "unknown_first": 20,
+        "first_correct": 12,
+        "first_is_last": 12,
+        "mismatch": 0,
+        "final_correct": 520
+      },
+      "right": {
+        "observed": {
+          "n": [
+            421,
+            231,
+            232,
+            80,
+            29
+          ],
+          "wins": [
+            231,
+            133,
+            104,
+            36,
+            19
+          ],
+          "rates": [
+            0.54869,
+            0.57576,
+            0.44828,
+            0.45,
+            0.65517
+          ]
+        },
+        "revealed": {
+          "n": [
+            497,
+            184,
+            226,
+            63,
+            23
+          ],
+          "wins": [
+            307,
+            80,
+            105,
+            18,
+            13
+          ],
+          "rates": [
+            0.61771,
+            0.43478,
+            0.4646,
+            0.28571,
+            0.56522
+          ]
+        },
+        "planned": {
+          "n": [
+            497,
+            178,
+            231,
+            62,
+            25
+          ],
+          "wins": [
+            307,
+            80,
+            105,
+            17,
+            14
+          ],
+          "rates": [
+            0.61771,
+            0.44944,
+            0.45455,
+            0.27419,
+            0.56
+          ]
+        }
+      },
+      "left": {
+        "observed": {
+          "n": [
+            242,
+            366,
+            203,
+            109,
+            73
+          ],
+          "wins": [
+            130,
+            223,
+            71,
+            72,
+            27
+          ],
+          "rates": [
+            0.53719,
+            0.60929,
+            0.34975,
+            0.66055,
+            0.36986
+          ]
+        },
+        "revealed": {
+          "n": [
+            301,
+            316,
+            257,
+            51,
+            68
+          ],
+          "wins": [
+            189,
+            167,
+            132,
+            15,
+            20
+          ],
+          "rates": [
+            0.62791,
+            0.52848,
+            0.51362,
+            0.29412,
+            0.29412
+          ]
+        },
+        "planned": {
+          "n": [
+            301,
+            310,
+            262,
+            50,
+            70
+          ],
+          "wins": [
+            189,
+            167,
+            132,
+            14,
+            21
+          ],
+          "rates": [
+            0.62791,
+            0.53871,
+            0.50382,
+            0.28,
+            0.3
+          ]
+        }
+      },
+      "matched": {
+        "groups": 70,
+        "rows": 363,
+        "pairs": 362,
+        "raw_winner_later": 117,
+        "right_winner_later": 71,
+        "left_same": 300,
+        "raw_same": 245,
+        "right_same": 291,
+        "left_winner_later": 62
+      },
+      "strict": {
+        "groups": 70,
+        "rows": 362,
+        "pairs": 361,
+        "raw_winner_later": 116,
+        "right_winner_later": 70,
+        "left_same": 299,
+        "raw_same": 245,
+        "right_same": 291,
+        "left_winner_later": 62
+      }
+    },
+    "models": {
+      "claude-sonnet4.5": {
+        "all": {
+          "n": 97,
+          "unknown_first": 12,
+          "first_correct": 10,
+          "first_is_last": 10,
+          "mismatch": 0,
+          "final_correct": 43
+        },
+        "incomplete": {
+          "n": 96,
+          "unknown_first": 12,
+          "first_correct": 9,
+          "first_is_last": 9,
+          "mismatch": 0,
+          "final_correct": 42
+        },
+        "first_before_plan": {
+          "n": 96,
+          "unknown_first": 12,
+          "first_correct": 9,
+          "first_is_last": 9,
+          "mismatch": 0,
+          "final_correct": 42
+        },
+        "right": {
+          "observed": {
+            "n": [
+              1,
+              17,
+              37,
+              25,
+              17
+            ],
+            "wins": [
+              1,
+              3,
+              15,
+              10,
+              14
+            ],
+            "rates": [
+              1.0,
+              0.17647,
+              0.40541,
+              0.4,
+              0.82353
+            ]
+          },
+          "revealed": {
+            "n": [
+              2,
+              22,
+              35,
+              25,
+              13
+            ],
+            "wins": [
+              2,
+              7,
+              15,
+              9,
+              10
+            ],
+            "rates": [
+              1.0,
+              0.31818,
+              0.42857,
+              0.36,
+              0.76923
+            ]
+          },
+          "planned": {
+            "n": [
+              2,
+              21,
+              36,
+              23,
+              15
+            ],
+            "wins": [
+              2,
+              7,
+              15,
+              8,
+              11
+            ],
+            "rates": [
+              1.0,
+              0.33333,
+              0.41667,
+              0.34783,
+              0.73333
+            ]
+          }
+        },
+        "left": {
+          "observed": {
+            "n": [
+              0,
+              7,
+              41,
+              18,
+              31
+            ],
+            "wins": [
+              0,
+              2,
+              16,
+              7,
+              18
+            ],
+            "rates": [
+              null,
+              0.28571,
+              0.39024,
+              0.38889,
+              0.58065
+            ]
+          },
+          "revealed": {
+            "n": [
+              0,
+              9,
+              44,
+              17,
+              27
+            ],
+            "wins": [
+              0,
+              3,
+              21,
+              6,
+              13
+            ],
+            "rates": [
+              null,
+              0.33333,
+              0.47727,
+              0.35294,
+              0.48148
+            ]
+          },
+          "planned": {
+            "n": [
+              0,
+              8,
+              45,
+              15,
+              29
+            ],
+            "wins": [
+              0,
+              3,
+              21,
+              5,
+              14
+            ],
+            "rates": [
+              null,
+              0.375,
+              0.46667,
+              0.33333,
+              0.48276
+            ]
+          }
+        },
+        "matched": {
+          "groups": 5,
+          "rows": 19,
+          "pairs": 16,
+          "raw_winner_later": 10,
+          "right_winner_later": 7,
+          "left_same": 12,
+          "raw_same": 6,
+          "right_same": 9,
+          "left_winner_later": 4
+        },
+        "strict": {
+          "groups": 5,
+          "rows": 19,
+          "pairs": 16,
+          "raw_winner_later": 10,
+          "right_winner_later": 7,
+          "left_same": 12,
+          "raw_same": 6,
+          "right_same": 9,
+          "left_winner_later": 4
+        }
+      },
+      "deepseek-r1": {
+        "all": {
+          "n": 147,
+          "unknown_first": 2,
+          "first_correct": 2,
+          "first_is_last": 2,
+          "mismatch": 0,
+          "final_correct": 50
+        },
+        "incomplete": {
+          "n": 145,
+          "unknown_first": 2,
+          "first_correct": 0,
+          "first_is_last": 0,
+          "mismatch": 0,
+          "final_correct": 48
+        },
+        "first_before_plan": {
+          "n": 145,
+          "unknown_first": 2,
+          "first_correct": 0,
+          "first_is_last": 0,
+          "mismatch": 0,
+          "final_correct": 48
+        },
+        "right": {
+          "observed": {
+            "n": [
+              5,
+              33,
+              80,
+              23,
+              6
+            ],
+            "wins": [
+              3,
+              6,
+              30,
+              9,
+              2
+            ],
+            "rates": [
+              0.6,
+              0.18182,
+              0.375,
+              0.3913,
+              0.33333
+            ]
+          },
+          "revealed": {
+            "n": [
+              8,
+              44,
+              73,
+              16,
+              6
+            ],
+            "wins": [
+              6,
+              12,
+              28,
+              2,
+              2
+            ],
+            "rates": [
+              0.75,
+              0.27273,
+              0.38356,
+              0.125,
+              0.33333
+            ]
+          },
+          "planned": {
+            "n": [
+              8,
+              39,
+              78,
+              16,
+              6
+            ],
+            "wins": [
+              6,
+              12,
+              28,
+              2,
+              2
+            ],
+            "rates": [
+              0.75,
+              0.30769,
+              0.35897,
+              0.125,
+              0.33333
+            ]
+          }
+        },
+        "left": {
+          "observed": {
+            "n": [
+              1,
+              24,
+              70,
+              34,
+              18
+            ],
+            "wins": [
+              0,
+              8,
+              16,
+              24,
+              2
+            ],
+            "rates": [
+              0.0,
+              0.33333,
+              0.22857,
+              0.70588,
+              0.11111
+            ]
+          },
+          "revealed": {
+            "n": [
+              1,
+              29,
+              86,
+              12,
+              19
+            ],
+            "wins": [
+              0,
+              8,
+              37,
+              3,
+              2
+            ],
+            "rates": [
+              0.0,
+              0.27586,
+              0.43023,
+              0.25,
+              0.10526
+            ]
+          },
+          "planned": {
+            "n": [
+              1,
+              24,
+              91,
+              12,
+              19
+            ],
+            "wins": [
+              0,
+              8,
+              37,
+              3,
+              2
+            ],
+            "rates": [
+              0.0,
+              0.33333,
+              0.40659,
+              0.25,
+              0.10526
+            ]
+          }
+        },
+        "matched": {
+          "groups": 11,
+          "rows": 58,
+          "pairs": 57,
+          "raw_winner_later": 33,
+          "right_winner_later": 23,
+          "left_winner_later": 22,
+          "raw_same": 24,
+          "right_same": 34,
+          "left_same": 35
+        },
+        "strict": {
+          "groups": 11,
+          "rows": 57,
+          "pairs": 56,
+          "raw_winner_later": 32,
+          "right_winner_later": 22,
+          "left_winner_later": 22,
+          "raw_same": 24,
+          "right_same": 34,
+          "left_same": 34
+        }
+      },
+      "llama3.3-70b": {
+        "all": {
+          "n": 150,
+          "unknown_first": 0,
+          "first_correct": 0,
+          "first_is_last": 0,
+          "mismatch": 0,
+          "final_correct": 104
+        },
+        "incomplete": {
+          "n": 150,
+          "unknown_first": 0,
+          "first_correct": 0,
+          "first_is_last": 0,
+          "mismatch": 0,
+          "final_correct": 104
+        },
+        "first_before_plan": {
+          "n": 150,
+          "unknown_first": 0,
+          "first_correct": 0,
+          "first_is_last": 0,
+          "mismatch": 0,
+          "final_correct": 104
+        },
+        "right": {
+          "observed": {
+            "n": [
+              110,
+              40,
+              0,
+              0,
+              0
+            ],
+            "wins": [
+              68,
+              36,
+              0,
+              0,
+              0
+            ],
+            "rates": [
+              0.61818,
+              0.9,
+              null,
+              null,
+              null
+            ]
+          },
+          "revealed": {
+            "n": [
+              132,
+              18,
+              0,
+              0,
+              0
+            ],
+            "wins": [
+              90,
+              14,
+              0,
+              0,
+              0
+            ],
+            "rates": [
+              0.68182,
+              0.77778,
+              null,
+              null,
+              null
+            ]
+          },
+          "planned": {
+            "n": [
+              132,
+              18,
+              0,
+              0,
+              0
+            ],
+            "wins": [
+              90,
+              14,
+              0,
+              0,
+              0
+            ],
+            "rates": [
+              0.68182,
+              0.77778,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        "left": {
+          "observed": {
+            "n": [
+              65,
+              85,
+              0,
+              0,
+              0
+            ],
+            "wins": [
+              36,
+              68,
+              0,
+              0,
+              0
+            ],
+            "rates": [
+              0.55385,
+              0.8,
+              null,
+              null,
+              null
+            ]
+          },
+          "revealed": {
+            "n": [
+              84,
+              66,
+              0,
+              0,
+              0
+            ],
+            "wins": [
+              55,
+              49,
+              0,
+              0,
+              0
+            ],
+            "rates": [
+              0.65476,
+              0.74242,
+              null,
+              null,
+              null
+            ]
+          },
+          "planned": {
+            "n": [
+              84,
+              66,
+              0,
+              0,
+              0
+            ],
+            "wins": [
+              55,
+              49,
+              0,
+              0,
+              0
+            ],
+            "rates": [
+              0.65476,
+              0.74242,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        "matched": {
+          "groups": 7,
+          "rows": 42,
+          "pairs": 44,
+          "raw_winner_later": 9,
+          "right_winner_later": 4,
+          "left_winner_later": 9,
+          "right_same": 40,
+          "raw_same": 35,
+          "left_same": 35
+        },
+        "strict": {
+          "groups": 7,
+          "rows": 42,
+          "pairs": 44,
+          "raw_winner_later": 9,
+          "right_winner_later": 4,
+          "left_winner_later": 9,
+          "right_same": 40,
+          "raw_same": 35,
+          "left_same": 35
+        }
+      },
+      "llama4-maverick": {
+        "all": {
+          "n": 150,
+          "unknown_first": 0,
+          "first_correct": 0,
+          "first_is_last": 0,
+          "mismatch": 0,
+          "final_correct": 91
+        },
+        "incomplete": {
+          "n": 150,
+          "unknown_first": 0,
+          "first_correct": 0,
+          "first_is_last": 0,
+          "mismatch": 0,
+          "final_correct": 91
+        },
+        "first_before_plan": {
+          "n": 150,
+          "unknown_first": 0,
+          "first_correct": 0,
+          "first_is_last": 0,
+          "mismatch": 0,
+          "final_correct": 91
+        },
+        "right": {
+          "observed": {
+            "n": [
+              110,
+              36,
+              2,
+              2,
+              0
+            ],
+            "wins": [
+              58,
+              29,
+              2,
+              2,
+              0
+            ],
+            "rates": [
+              0.52727,
+              0.80556,
+              1.0,
+              1.0,
+              null
+            ]
+          },
+          "revealed": {
+            "n": [
+              127,
+              19,
+              4,
+              0,
+              0
+            ],
+            "wins": [
+              75,
+              12,
+              4,
+              0,
+              0
+            ],
+            "rates": [
+              0.59055,
+              0.63158,
+              1.0,
+              null,
+              null
+            ]
+          },
+          "planned": {
+            "n": [
+              127,
+              19,
+              4,
+              0,
+              0
+            ],
+            "wins": [
+              75,
+              12,
+              4,
+              0,
+              0
+            ],
+            "rates": [
+              0.59055,
+              0.63158,
+              1.0,
+              null,
+              null
+            ]
+          }
+        },
+        "left": {
+          "observed": {
+            "n": [
+              65,
+              81,
+              0,
+              4,
+              0
+            ],
+            "wins": [
+              35,
+              52,
+              0,
+              4,
+              0
+            ],
+            "rates": [
+              0.53846,
+              0.64198,
+              null,
+              1.0,
+              null
+            ]
+          },
+          "revealed": {
+            "n": [
+              79,
+              67,
+              4,
+              0,
+              0
+            ],
+            "wins": [
+              49,
+              38,
+              4,
+              0,
+              0
+            ],
+            "rates": [
+              0.62025,
+              0.56716,
+              1.0,
+              null,
+              null
+            ]
+          },
+          "planned": {
+            "n": [
+              79,
+              67,
+              4,
+              0,
+              0
+            ],
+            "wins": [
+              49,
+              38,
+              4,
+              0,
+              0
+            ],
+            "rates": [
+              0.62025,
+              0.56716,
+              1.0,
+              null,
+              null
+            ]
+          }
+        },
+        "matched": {
+          "groups": 10,
+          "rows": 60,
+          "pairs": 62,
+          "raw_same": 46,
+          "right_same": 54,
+          "left_same": 54,
+          "raw_winner_later": 16,
+          "right_winner_later": 8,
+          "left_winner_later": 8
+        },
+        "strict": {
+          "groups": 10,
+          "rows": 60,
+          "pairs": 62,
+          "raw_same": 46,
+          "right_same": 54,
+          "left_same": 54,
+          "raw_winner_later": 16,
+          "right_winner_later": 8,
+          "left_winner_later": 8
+        }
+      },
+      "mistral-pixtral-l": {
+        "all": {
+          "n": 98,
+          "unknown_first": 5,
+          "first_correct": 2,
+          "first_is_last": 2,
+          "mismatch": 0,
+          "final_correct": 55
+        },
+        "incomplete": {
+          "n": 98,
+          "unknown_first": 5,
+          "first_correct": 2,
+          "first_is_last": 2,
+          "mismatch": 0,
+          "final_correct": 55
+        },
+        "first_before_plan": {
+          "n": 98,
+          "unknown_first": 5,
+          "first_correct": 2,
+          "first_is_last": 2,
+          "mismatch": 0,
+          "final_correct": 55
+        },
+        "right": {
+          "observed": {
+            "n": [
+              60,
+              28,
+              6,
+              2,
+              2
+            ],
+            "wins": [
+              28,
+              18,
+              5,
+              2,
+              2
+            ],
+            "rates": [
+              0.46667,
+              0.64286,
+              0.83333,
+              1.0,
+              1.0
+            ]
+          },
+          "revealed": {
+            "n": [
+              69,
+              19,
+              6,
+              3,
+              1
+            ],
+            "wins": [
+              37,
+              9,
+              5,
+              3,
+              1
+            ],
+            "rates": [
+              0.53623,
+              0.47368,
+              0.83333,
+              1.0,
+              1.0
+            ]
+          },
+          "planned": {
+            "n": [
+              69,
+              19,
+              6,
+              3,
+              1
+            ],
+            "wins": [
+              37,
+              9,
+              5,
+              3,
+              1
+            ],
+            "rates": [
+              0.53623,
+              0.47368,
+              0.83333,
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "left": {
+          "observed": {
+            "n": [
+              33,
+              55,
+              2,
+              5,
+              3
+            ],
+            "wins": [
+              18,
+              28,
+              1,
+              5,
+              3
+            ],
+            "rates": [
+              0.54545,
+              0.50909,
+              0.5,
+              1.0,
+              1.0
+            ]
+          },
+          "revealed": {
+            "n": [
+              40,
+              48,
+              5,
+              3,
+              2
+            ],
+            "wins": [
+              25,
+              21,
+              4,
+              3,
+              2
+            ],
+            "rates": [
+              0.625,
+              0.4375,
+              0.8,
+              1.0,
+              1.0
+            ]
+          },
+          "planned": {
+            "n": [
+              40,
+              48,
+              5,
+              3,
+              2
+            ],
+            "wins": [
+              25,
+              21,
+              4,
+              3,
+              2
+            ],
+            "rates": [
+              0.625,
+              0.4375,
+              0.8,
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "matched": {
+          "groups": 6,
+          "rows": 25,
+          "pairs": 23,
+          "raw_same": 19,
+          "right_same": 23,
+          "left_same": 23,
+          "raw_winner_later": 4
+        },
+        "strict": {
+          "groups": 6,
+          "rows": 25,
+          "pairs": 23,
+          "raw_same": 19,
+          "right_same": 23,
+          "left_same": 23,
+          "raw_winner_later": 4
+        }
+      },
+      "nova2-lite": {
+        "all": {
+          "n": 127,
+          "unknown_first": 0,
+          "first_correct": 1,
+          "first_is_last": 1,
+          "mismatch": 0,
+          "final_correct": 55
+        },
+        "incomplete": {
+          "n": 127,
+          "unknown_first": 0,
+          "first_correct": 1,
+          "first_is_last": 1,
+          "mismatch": 0,
+          "final_correct": 55
+        },
+        "first_before_plan": {
+          "n": 127,
+          "unknown_first": 0,
+          "first_correct": 1,
+          "first_is_last": 1,
+          "mismatch": 0,
+          "final_correct": 55
+        },
+        "right": {
+          "observed": {
+            "n": [
+              0,
+              39,
+              69,
+              16,
+              3
+            ],
+            "wins": [
+              0,
+              16,
+              34,
+              4,
+              1
+            ],
+            "rates": [
+              null,
+              0.41026,
+              0.49275,
+              0.25,
+              0.33333
+            ]
+          },
+          "revealed": {
+            "n": [
+              5,
+              38,
+              69,
+              13,
+              2
+            ],
+            "wins": [
+              5,
+              15,
+              34,
+              1,
+              0
+            ],
+            "rates": [
+              1.0,
+              0.39474,
+              0.49275,
+              0.07692,
+              0.0
+            ]
+          },
+          "planned": {
+            "n": [
+              5,
+              38,
+              69,
+              13,
+              2
+            ],
+            "wins": [
+              5,
+              15,
+              34,
+              1,
+              0
+            ],
+            "rates": [
+              1.0,
+              0.39474,
+              0.49275,
+              0.07692,
+              0.0
+            ]
+          }
+        },
+        "left": {
+          "observed": {
+            "n": [
+              0,
+              20,
+              65,
+              27,
+              15
+            ],
+            "wins": [
+              0,
+              9,
+              27,
+              18,
+              1
+            ],
+            "rates": [
+              null,
+              0.45,
+              0.41538,
+              0.66667,
+              0.06667
+            ]
+          },
+          "revealed": {
+            "n": [
+              0,
+              22,
+              81,
+              10,
+              14
+            ],
+            "wins": [
+              0,
+              11,
+              43,
+              1,
+              0
+            ],
+            "rates": [
+              null,
+              0.5,
+              0.53086,
+              0.1,
+              0.0
+            ]
+          },
+          "planned": {
+            "n": [
+              0,
+              22,
+              81,
+              10,
+              14
+            ],
+            "wins": [
+              0,
+              11,
+              43,
+              1,
+              0
+            ],
+            "rates": [
+              null,
+              0.5,
+              0.53086,
+              0.1,
+              0.0
+            ]
+          }
+        },
+        "matched": {
+          "groups": 12,
+          "rows": 60,
+          "pairs": 64,
+          "raw_same": 38,
+          "right_same": 47,
+          "left_same": 52,
+          "raw_winner_later": 26,
+          "right_winner_later": 17,
+          "left_winner_later": 12
+        },
+        "strict": {
+          "groups": 12,
+          "rows": 60,
+          "pairs": 64,
+          "raw_same": 38,
+          "right_same": 47,
+          "left_same": 52,
+          "raw_winner_later": 26,
+          "right_winner_later": 17,
+          "left_winner_later": 12
+        }
+      },
+      "palmyra-x5": {
+        "all": {
+          "n": 75,
+          "unknown_first": 0,
+          "first_correct": 0,
+          "first_is_last": 0,
+          "mismatch": 0,
+          "final_correct": 47
+        },
+        "incomplete": {
+          "n": 75,
+          "unknown_first": 0,
+          "first_correct": 0,
+          "first_is_last": 0,
+          "mismatch": 0,
+          "final_correct": 47
+        },
+        "first_before_plan": {
+          "n": 75,
+          "unknown_first": 0,
+          "first_correct": 0,
+          "first_is_last": 0,
+          "mismatch": 0,
+          "final_correct": 47
+        },
+        "right": {
+          "observed": {
+            "n": [
+              27,
+              12,
+              24,
+              11,
+              1
+            ],
+            "wins": [
+              20,
+              9,
+              10,
+              8,
+              0
+            ],
+            "rates": [
+              0.74074,
+              0.75,
+              0.41667,
+              0.72727,
+              0.0
+            ]
+          },
+          "revealed": {
+            "n": [
+              36,
+              8,
+              24,
+              6,
+              1
+            ],
+            "wins": [
+              29,
+              5,
+              10,
+              3,
+              0
+            ],
+            "rates": [
+              0.80556,
+              0.625,
+              0.41667,
+              0.5,
+              0.0
+            ]
+          },
+          "planned": {
+            "n": [
+              36,
+              8,
+              23,
+              7,
+              1
+            ],
+            "wins": [
+              29,
+              5,
+              10,
+              3,
+              0
+            ],
+            "rates": [
+              0.80556,
+              0.625,
+              0.43478,
+              0.42857,
+              0.0
+            ]
+          }
+        },
+        "left": {
+          "observed": {
+            "n": [
+              12,
+              27,
+              20,
+              10,
+              6
+            ],
+            "wins": [
+              10,
+              19,
+              8,
+              7,
+              3
+            ],
+            "rates": [
+              0.83333,
+              0.7037,
+              0.4,
+              0.7,
+              0.5
+            ]
+          },
+          "revealed": {
+            "n": [
+              19,
+              20,
+              27,
+              3,
+              6
+            ],
+            "wins": [
+              17,
+              12,
+              15,
+              0,
+              3
+            ],
+            "rates": [
+              0.89474,
+              0.6,
+              0.55556,
+              0.0,
+              0.5
+            ]
+          },
+          "planned": {
+            "n": [
+              19,
+              20,
+              26,
+              4,
+              6
+            ],
+            "wins": [
+              17,
+              12,
+              15,
+              0,
+              3
+            ],
+            "rates": [
+              0.89474,
+              0.6,
+              0.57692,
+              0.0,
+              0.5
+            ]
+          }
+        },
+        "matched": {
+          "groups": 5,
+          "rows": 19,
+          "pairs": 18,
+          "raw_same": 15,
+          "right_same": 18,
+          "left_same": 16,
+          "raw_winner_later": 3,
+          "left_winner_later": 2
+        },
+        "strict": {
+          "groups": 5,
+          "rows": 19,
+          "pairs": 18,
+          "raw_same": 15,
+          "right_same": 18,
+          "left_same": 16,
+          "raw_winner_later": 3,
+          "left_winner_later": 2
+        }
+      },
+      "qwen3-32b": {
+        "all": {
+          "n": 149,
+          "unknown_first": 1,
+          "first_correct": 0,
+          "first_is_last": 0,
+          "mismatch": 0,
+          "final_correct": 78
+        },
+        "incomplete": {
+          "n": 149,
+          "unknown_first": 1,
+          "first_correct": 0,
+          "first_is_last": 0,
+          "mismatch": 0,
+          "final_correct": 78
+        },
+        "first_before_plan": {
+          "n": 149,
+          "unknown_first": 1,
+          "first_correct": 0,
+          "first_is_last": 0,
+          "mismatch": 0,
+          "final_correct": 78
+        },
+        "right": {
+          "observed": {
+            "n": [
+              108,
+              26,
+              14,
+              1,
+              0
+            ],
+            "wins": [
+              53,
+              16,
+              8,
+              1,
+              0
+            ],
+            "rates": [
+              0.49074,
+              0.61538,
+              0.57143,
+              1.0,
+              null
+            ]
+          },
+          "revealed": {
+            "n": [
+              118,
+              16,
+              15,
+              0,
+              0
+            ],
+            "wins": [
+              63,
+              6,
+              9,
+              0,
+              0
+            ],
+            "rates": [
+              0.5339,
+              0.375,
+              0.6,
+              null,
+              null
+            ]
+          },
+          "planned": {
+            "n": [
+              118,
+              16,
+              15,
+              0,
+              0
+            ],
+            "wins": [
+              63,
+              6,
+              9,
+              0,
+              0
+            ],
+            "rates": [
+              0.5339,
+              0.375,
+              0.6,
+              null,
+              null
+            ]
+          }
+        },
+        "left": {
+          "observed": {
+            "n": [
+              66,
+              67,
+              5,
+              11,
+              0
+            ],
+            "wins": [
+              31,
+              37,
+              3,
+              7,
+              0
+            ],
+            "rates": [
+              0.4697,
+              0.55224,
+              0.6,
+              0.63636,
+              null
+            ]
+          },
+          "revealed": {
+            "n": [
+              78,
+              55,
+              10,
+              6,
+              0
+            ],
+            "wins": [
+              43,
+              25,
+              8,
+              2,
+              0
+            ],
+            "rates": [
+              0.55128,
+              0.45455,
+              0.8,
+              0.33333,
+              null
+            ]
+          },
+          "planned": {
+            "n": [
+              78,
+              55,
+              10,
+              6,
+              0
+            ],
+            "wins": [
+              43,
+              25,
+              8,
+              2,
+              0
+            ],
+            "rates": [
+              0.55128,
+              0.45455,
+              0.8,
+              0.33333,
+              null
+            ]
+          }
+        },
+        "matched": {
+          "groups": 14,
+          "rows": 80,
+          "pairs": 78,
+          "raw_same": 62,
+          "right_same": 66,
+          "left_same": 73,
+          "raw_winner_later": 16,
+          "right_winner_later": 12,
+          "left_winner_later": 5
+        },
+        "strict": {
+          "groups": 14,
+          "rows": 80,
+          "pairs": 78,
+          "raw_same": 62,
+          "right_same": 66,
+          "left_same": 73,
+          "raw_winner_later": 16,
+          "right_winner_later": 12,
+          "left_winner_later": 5
+        }
+      }
+    }
+  }
+}

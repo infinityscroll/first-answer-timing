@@ -1,0 +1,662 @@
+{
+  "math": {
+    "unique_scored_conversations": 1656,
+    "out_of_range": [
+      [
+        "sharded_math_llama4-maverick.jsonl",
+        257
+      ]
+    ],
+    "valid_only": {
+      "all": {
+        "n": 1655,
+        "unknown_first": 0,
+        "first_correct": 558,
+        "first_is_last": 654,
+        "mismatch": 96,
+        "final_correct": 1057
+      },
+      "incomplete": {
+        "n": 1250,
+        "unknown_first": 0,
+        "first_correct": 249,
+        "first_is_last": 249,
+        "mismatch": 0,
+        "final_correct": 748
+      },
+      "first_before_plan": {
+        "n": 1218,
+        "unknown_first": 0,
+        "first_correct": 245,
+        "first_is_last": 245,
+        "mismatch": 0,
+        "final_correct": 741
+      },
+      "right": {
+        "observed": {
+          "n": [
+            27,
+            165,
+            308,
+            391,
+            764
+          ],
+          "wins": [
+            8,
+            59,
+            168,
+            227,
+            595
+          ],
+          "rates": [
+            0.2963,
+            0.35758,
+            0.54545,
+            0.58056,
+            0.7788
+          ]
+        },
+        "revealed": {
+          "n": [
+            28,
+            211,
+            367,
+            520,
+            529
+          ],
+          "wins": [
+            13,
+            114,
+            228,
+            346,
+            356
+          ],
+          "rates": [
+            0.46429,
+            0.54028,
+            0.62125,
+            0.66538,
+            0.67297
+          ]
+        },
+        "planned": {
+          "n": [
+            28,
+            197,
+            351,
+            495,
+            584
+          ],
+          "wins": [
+            13,
+            109,
+            222,
+            340,
+            373
+          ],
+          "rates": [
+            0.46429,
+            0.5533,
+            0.63248,
+            0.68687,
+            0.6387
+          ]
+        }
+      },
+      "left": {
+        "observed": {
+          "n": [
+            12,
+            146,
+            256,
+            368,
+            873
+          ],
+          "wins": [
+            1,
+            40,
+            129,
+            223,
+            664
+          ],
+          "rates": [
+            0.08333,
+            0.27397,
+            0.50391,
+            0.60598,
+            0.7606
+          ]
+        },
+        "revealed": {
+          "n": [
+            17,
+            193,
+            278,
+            498,
+            669
+          ],
+          "wins": [
+            7,
+            97,
+            152,
+            338,
+            463
+          ],
+          "rates": [
+            0.41176,
+            0.50259,
+            0.54676,
+            0.67871,
+            0.69208
+          ]
+        },
+        "planned": {
+          "n": [
+            17,
+            179,
+            268,
+            465,
+            726
+          ],
+          "wins": [
+            7,
+            92,
+            149,
+            328,
+            481
+          ],
+          "rates": [
+            0.41176,
+            0.51397,
+            0.55597,
+            0.70538,
+            0.66253
+          ]
+        }
+      },
+      "matched": {
+        "groups": 137,
+        "rows": 577,
+        "pairs": 555,
+        "raw_winner_later": 177,
+        "right_winner_later": 133,
+        "left_winner_later": 83,
+        "immediate_win": 251,
+        "immediate_win_incomplete": 91,
+        "raw_same": 364,
+        "right_same": 414,
+        "left_same": 463,
+        "raw_winner_earlier": 14,
+        "right_winner_earlier": 8,
+        "left_winner_earlier": 9
+      },
+      "strict": {
+        "groups": 115,
+        "rows": 469,
+        "pairs": 438,
+        "raw_same": 290,
+        "right_same": 327,
+        "left_same": 379,
+        "immediate_win": 199,
+        "raw_winner_later": 143,
+        "raw_winner_earlier": 5,
+        "right_winner_later": 109,
+        "left_winner_later": 57,
+        "immediate_win_incomplete": 76,
+        "right_winner_earlier": 2,
+        "left_winner_earlier": 2
+      }
+    },
+    "same_text_including_first_answer": {},
+    "moved_bins": []
+  },
+  "actions": {
+    "unique_scored_conversations": 993,
+    "out_of_range": [],
+    "valid_only": {
+      "all": {
+        "n": 993,
+        "unknown_first": 20,
+        "first_correct": 15,
+        "first_is_last": 15,
+        "mismatch": 0,
+        "final_correct": 523
+      },
+      "incomplete": {
+        "n": 990,
+        "unknown_first": 20,
+        "first_correct": 12,
+        "first_is_last": 12,
+        "mismatch": 0,
+        "final_correct": 520
+      },
+      "first_before_plan": {
+        "n": 990,
+        "unknown_first": 20,
+        "first_correct": 12,
+        "first_is_last": 12,
+        "mismatch": 0,
+        "final_correct": 520
+      },
+      "right": {
+        "observed": {
+          "n": [
+            421,
+            231,
+            232,
+            80,
+            29
+          ],
+          "wins": [
+            231,
+            133,
+            104,
+            36,
+            19
+          ],
+          "rates": [
+            0.54869,
+            0.57576,
+            0.44828,
+            0.45,
+            0.65517
+          ]
+        },
+        "revealed": {
+          "n": [
+            497,
+            184,
+            226,
+            63,
+            23
+          ],
+          "wins": [
+            307,
+            80,
+            105,
+            18,
+            13
+          ],
+          "rates": [
+            0.61771,
+            0.43478,
+            0.4646,
+            0.28571,
+            0.56522
+          ]
+        },
+        "planned": {
+          "n": [
+            497,
+            178,
+            231,
+            62,
+            25
+          ],
+          "wins": [
+            307,
+            80,
+            105,
+            17,
+            14
+          ],
+          "rates": [
+            0.61771,
+            0.44944,
+            0.45455,
+            0.27419,
+            0.56
+          ]
+        }
+      },
+      "left": {
+        "observed": {
+          "n": [
+            242,
+            366,
+            203,
+            109,
+            73
+          ],
+          "wins": [
+            130,
+            223,
+            71,
+            72,
+            27
+          ],
+          "rates": [
+            0.53719,
+            0.60929,
+            0.34975,
+            0.66055,
+            0.36986
+          ]
+        },
+        "revealed": {
+          "n": [
+            301,
+            316,
+            257,
+            51,
+            68
+          ],
+          "wins": [
+            189,
+            167,
+            132,
+            15,
+            20
+          ],
+          "rates": [
+            0.62791,
+            0.52848,
+            0.51362,
+            0.29412,
+            0.29412
+          ]
+        },
+        "planned": {
+          "n": [
+            301,
+            310,
+            262,
+            50,
+            70
+          ],
+          "wins": [
+            189,
+            167,
+            132,
+            14,
+            21
+          ],
+          "rates": [
+            0.62791,
+            0.53871,
+            0.50382,
+            0.28,
+            0.3
+          ]
+        }
+      },
+      "matched": {
+        "groups": 70,
+        "rows": 363,
+        "pairs": 362,
+        "raw_winner_later": 117,
+        "right_winner_later": 71,
+        "left_same": 300,
+        "raw_same": 245,
+        "right_same": 291,
+        "left_winner_later": 62
+      },
+      "strict": {
+        "groups": 70,
+        "rows": 362,
+        "pairs": 361,
+        "raw_winner_later": 116,
+        "right_winner_later": 70,
+        "left_same": 299,
+        "raw_same": 245,
+        "right_same": 291,
+        "left_winner_later": 62
+      }
+    },
+    "same_text_including_first_answer": {
+      "groups": 34,
+      "rows": 139,
+      "pairs": 117,
+      "fraction_same": 93,
+      "right_same": 106,
+      "left_same": 103,
+      "fraction_winner_later": 24,
+      "left_winner_later": 14,
+      "right_winner_later": 11
+    },
+    "moved_bins": [
+      [
+        {
+          "file": "sharded_actions_llama3.3-70b.jsonl",
+          "line": 103,
+          "F": 1,
+          "L": 4,
+          "K": 1,
+          "S": 6,
+          "first_success": false,
+          "final_success": 1
+        },
+        {
+          "file": "sharded_actions_llama3.3-70b.jsonl",
+          "line": 58,
+          "F": 1,
+          "L": 6,
+          "K": 1,
+          "S": 6,
+          "first_success": false,
+          "final_success": 0
+        }
+      ],
+      [
+        {
+          "file": "sharded_actions_llama3.3-70b.jsonl",
+          "line": 148,
+          "F": 1,
+          "L": 4,
+          "K": 1,
+          "S": 6,
+          "first_success": false,
+          "final_success": 1
+        },
+        {
+          "file": "sharded_actions_llama3.3-70b.jsonl",
+          "line": 58,
+          "F": 1,
+          "L": 6,
+          "K": 1,
+          "S": 6,
+          "first_success": false,
+          "final_success": 0
+        }
+      ],
+      [
+        {
+          "file": "sharded_actions_llama4-maverick.jsonl",
+          "line": 134,
+          "F": 1,
+          "L": 3,
+          "K": 1,
+          "S": 5,
+          "first_success": false,
+          "final_success": 1
+        },
+        {
+          "file": "sharded_actions_llama4-maverick.jsonl",
+          "line": 107,
+          "F": 1,
+          "L": 5,
+          "K": 1,
+          "S": 5,
+          "first_success": false,
+          "final_success": 0
+        }
+      ],
+      [
+        {
+          "file": "sharded_actions_llama4-maverick.jsonl",
+          "line": 134,
+          "F": 1,
+          "L": 3,
+          "K": 1,
+          "S": 5,
+          "first_success": false,
+          "final_success": 1
+        },
+        {
+          "file": "sharded_actions_llama4-maverick.jsonl",
+          "line": 131,
+          "F": 1,
+          "L": 5,
+          "K": 1,
+          "S": 5,
+          "first_success": false,
+          "final_success": 0
+        }
+      ],
+      [
+        {
+          "file": "sharded_actions_llama4-maverick.jsonl",
+          "line": 148,
+          "F": 1,
+          "L": 4,
+          "K": 1,
+          "S": 5,
+          "first_success": false,
+          "final_success": 1
+        },
+        {
+          "file": "sharded_actions_llama4-maverick.jsonl",
+          "line": 107,
+          "F": 1,
+          "L": 5,
+          "K": 1,
+          "S": 5,
+          "first_success": false,
+          "final_success": 0
+        }
+      ],
+      [
+        {
+          "file": "sharded_actions_llama4-maverick.jsonl",
+          "line": 148,
+          "F": 1,
+          "L": 4,
+          "K": 1,
+          "S": 5,
+          "first_success": false,
+          "final_success": 1
+        },
+        {
+          "file": "sharded_actions_llama4-maverick.jsonl",
+          "line": 131,
+          "F": 1,
+          "L": 5,
+          "K": 1,
+          "S": 5,
+          "first_success": false,
+          "final_success": 0
+        }
+      ],
+      [
+        {
+          "file": "sharded_actions_nova2-lite.jsonl",
+          "line": 16,
+          "F": 2,
+          "L": 4,
+          "K": 2,
+          "S": 5,
+          "first_success": false,
+          "final_success": 1
+        },
+        {
+          "file": "sharded_actions_nova2-lite.jsonl",
+          "line": 5,
+          "F": 2,
+          "L": 5,
+          "K": 2,
+          "S": 5,
+          "first_success": false,
+          "final_success": 0
+        }
+      ],
+      [
+        {
+          "file": "sharded_actions_nova2-lite.jsonl",
+          "line": 48,
+          "F": 2,
+          "L": 4,
+          "K": 2,
+          "S": 5,
+          "first_success": false,
+          "final_success": 1
+        },
+        {
+          "file": "sharded_actions_nova2-lite.jsonl",
+          "line": 125,
+          "F": 2,
+          "L": 5,
+          "K": 2,
+          "S": 5,
+          "first_success": false,
+          "final_success": 0
+        }
+      ],
+      [
+        {
+          "file": "sharded_actions_qwen3-32b.jsonl",
+          "line": 63,
+          "F": 1,
+          "L": 4,
+          "K": 1,
+          "S": 5,
+          "first_success": false,
+          "final_success": 1
+        },
+        {
+          "file": "sharded_actions_qwen3-32b.jsonl",
+          "line": 18,
+          "F": 1,
+          "L": 5,
+          "K": 1,
+          "S": 5,
+          "first_success": false,
+          "final_success": 0
+        }
+      ],
+      [
+        {
+          "file": "sharded_actions_qwen3-32b.jsonl",
+          "line": 67,
+          "F": 1,
+          "L": 4,
+          "K": 1,
+          "S": 5,
+          "first_success": false,
+          "final_success": 1
+        },
+        {
+          "file": "sharded_actions_qwen3-32b.jsonl",
+          "line": 18,
+          "F": 1,
+          "L": 5,
+          "K": 1,
+          "S": 5,
+          "first_success": false,
+          "final_success": 0
+        }
+      ],
+      [
+        {
+          "file": "sharded_actions_qwen3-32b.jsonl",
+          "line": 69,
+          "F": 1,
+          "L": 4,
+          "K": 1,
+          "S": 5,
+          "first_success": false,
+          "final_success": 1
+        },
+        {
+          "file": "sharded_actions_qwen3-32b.jsonl",
+          "line": 18,
+          "F": 1,
+          "L": 5,
+          "K": 1,
+          "S": 5,
+          "first_success": false,
+          "final_success": 0
+        }
+      ]
+    ]
+  }
+}
